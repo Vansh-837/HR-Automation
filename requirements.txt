@@ -1,0 +1,6 @@
+uvicorn==0.34.3
+fastapi==0.115.9
+langchain-community==0.3.24
+chromadb==1.0.12
+google-generativeai==0.8.5
+pyspellchecker==0.8.3
